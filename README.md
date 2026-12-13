@@ -6,6 +6,8 @@
 
 `Rust` · `TypeScript` · `React` · `llama.cpp` · `Tauri` · `OAuth 2.1 / Keycloak` · `Cloudflare Workers` · `PostgreSQL`
 
+📄 **[Download my resume (PDF)](https://github.com/anagri/anagri/raw/main/Amiruddin_Nagri_Resume_2026.pdf)**
+
 ---
 
 #### What I'm building: [BodhiApp](https://github.com/BodhiSearch/BodhiApp)
